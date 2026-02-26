@@ -46,8 +46,8 @@ Install dependencies:
 
 ```
 pip install -r requirements.txt
+```
 
----
 
 ## Author
 Subasri B - Gen ai Intern
